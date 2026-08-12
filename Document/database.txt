@@ -1,0 +1,8 @@
+//Create
+Scaffold-DbContext "Server=.;Database=OnlineBusTicketDB;User Id=sa;Password=YOUR_ACTUAL_PASSWORD;TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Models -Force  
+
+
+
+//Update 
+
+Scaffold-DbContext "Server=YOUR_SERVER_NAME;Database=OnlineBusTicketDB;User Id=YOUR_USERNAME;Password=YOUR_PASSWORD;TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Models -Force

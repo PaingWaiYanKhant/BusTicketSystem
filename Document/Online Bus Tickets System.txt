@@ -1,0 +1,32 @@
+Online Bus Tickets System
+
+Description: A web-based online bus ticketing system that helps customers to search 
+and book bus tickets easily and gives staff simple tools to manage routes, schedules, 
+and passenger bookings.
+
+What the Application Will Provide:
+
+Customer Side
+
+  • Find Bus Routes & Schedules: Search bus by Departure, Arrival, Travel Date
+  • View Bus Details: See the bus company name, bus type (VIP/Normal), departure time, 
+    and ticket price
+  • Seat Selection: Choose available seats from the bus layout grid
+  • Checkout & Booking: Enter passenger details (Name, Phone, NRC) and finish the 
+    booking
+
+Admin (or) Staff Side
+
+Management
+  • Add new Bus Routes: Create routes with departure time, price, and total seats
+  • View Current Schedules: Monitor active trips and available seats
+  • Edit Schedule details: Update departure times or ticket pricing
+  • Remove old routes: Delete expired or cancelled routes (use soft delete)
+
+Sales Dashboard: See past bookings and daily ticket sales totals
+
+What Data Will be Stored
+  ▪ Bus Routes & Schedules Data: Departure, Destination, Departure Time, Ticket Price
+  ▪ Buses & Operators Data: Bus Company Name, Bus Type, Total Seats
+  ▪ Passengers Data: Name, Phone Number, NRC Number
+  ▪ Booking & Ticket Data: Booking ID, Selected Seat Numbers, Payment Status, Travel Date

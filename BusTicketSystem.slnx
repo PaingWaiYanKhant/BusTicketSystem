@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BusTicketSystem.ConsoleApp/BusTicketSystem.ConsoleApp.csproj" />
+  <Project Path="BusTicketSystem.Database/BusTicketSystem.Database.csproj" />
+  <Project Path="BusTicketSystem.Domain/BusTicketSystem.Domain.csproj" />
+  <Project Path="BusTicketSystem.WebApi/BusTicketSystem.WebApi.csproj" />
+  <Project Path="BusTicketSystem.WinFormsApp/BusTicketSystem.WinFormsApp.csproj" />
+</Solution>
